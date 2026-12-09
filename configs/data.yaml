@@ -1,0 +1,13 @@
+# From-scratch baseline. Training and validation use the same image preprocessing.
+# Frozen split for sovitrath/diabetic-retinopathy-224x224-2019-data, version 4.
+# image_root is the mounted dataset root containing colored_images/ and train.csv.
+manifest_path: ../splits/aptos_cv67.csv
+image_root: null  # Supply the directory using --image-root in each runtime.
+image_suffix: .png
+image_size: 224
+batch_size: 16
+num_workers: 0
+seed: 67
+horizontal_flip: 0.0
+vertical_flip: 0.0
+rotation_degrees: 0.0

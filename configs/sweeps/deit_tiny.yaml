@@ -1,0 +1,24 @@
+name: deit-tiny-optimizer-s67
+program: src.cross_validate
+method: grid
+run_cap: 3
+metric:
+  name: mean_val_qwk
+  goal: maximize
+parameters:
+  # Each config supplies one paired setting to the existing trainer.
+  config:
+    values:
+      - configs/experiments/deit_tiny_lower_lr.yaml
+      - configs/experiments/deit_tiny_higher_weight_decay.yaml
+      - configs/experiments/deit_tiny_lower_lr_higher_weight_decay.yaml
+command:
+  - ${env}
+  - ${interpreter}
+  - -m
+  - ${program}
+  - --image-root
+  - ${envvar:APTOS_IMAGE_ROOT}
+  - --device
+  - cuda
+  - ${args}

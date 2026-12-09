@@ -1,0 +1,9 @@
+# Learning-rate trial: the CORN objective with a 3x higher peak learning rate.
+# Argmax decoding keeps macro F1 and accuracy above the baseline in earlier CORN runs.
+data_config: ../data_transfer.yaml
+model: mobilenet_v3_small
+pretrained: true
+objective: corn
+epochs: 20
+learning_rate: 0.0003
+weight_decay: 0.0001

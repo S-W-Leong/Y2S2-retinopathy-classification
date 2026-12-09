@@ -1,0 +1,171 @@
+{
+  "run_id": "fold-d",
+  "config_path": "configs/experiments/mobilenet_v3_small_lr7e-4_320px.yaml",
+  "settings": {
+    "experiment": {
+      "data_config": "configs/data_mobilenet_320px.yaml",
+      "model": "mobilenet_v3_small",
+      "pretrained": true,
+      "objective": "classification",
+      "epochs": 20,
+      "learning_rate": 0.0007,
+      "weight_decay": 0.0001,
+      "head_dropout": 0.0,
+      "dropout": null,
+      "decoder": "argmax",
+      "label_smoothing": 0.0,
+      "class_weights": "none",
+      "focal_gamma": 0.0
+    },
+    "data": {
+      "manifest_path": "splits/aptos_cv67.csv",
+      "image_root": "data/aptos224-v4",
+      "image_suffix": ".png",
+      "image_size": 320,
+      "batch_size": 16,
+      "num_workers": 0,
+      "seed": 67,
+      "horizontal_flip": 0.5,
+      "vertical_flip": 0.5,
+      "rotation_degrees": 15.0,
+      "extra_augmentation": "none"
+    },
+    "optimizer": {
+      "name": "AdamW",
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08
+    },
+    "schedule": {
+      "name": "linear_warmup_cosine",
+      "warmup_epochs": 1,
+      "warmup_start_fraction": 0.1,
+      "final_lr": 1e-06
+    },
+    "loss": "cross_entropy",
+    "precision": "float32"
+  },
+  "manifest": {
+    "path": "splits/aptos_cv67.csv",
+    "sha256": "f1b28ccd75b83eb195a1dc7ffd00178d8d2da5b8251c3b77faa04fcdd55056d2",
+    "split_version": "aptos_cv67",
+    "dataset": {
+      "id": "sovitrath/diabetic-retinopathy-224x224-2019-data/versions/4",
+      "version": 4
+    },
+    "validation_fold": "D"
+  },
+  "weights": "MobileNet_V3_Small_Weights.IMAGENET1K_V1",
+  "prediction_rule": "argmax",
+  "git": {
+    "commit": "99d46e48705a4405983401bca622727d439ff823",
+    "dirty": true
+  },
+  "device": "cuda:0",
+  "hardware": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "versions": {
+    "python": "3.12.16",
+    "torch": "2.9.1+cu128",
+    "torchvision": "0.24.1+cu128",
+    "Pillow": "12.3.0",
+    "PyYAML": "6.0.3",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "filelock": "4.2.10",
+    "timm": "1.0.31"
+  },
+  "updates_per_epoch": 156,
+  "epochs_completed": 20,
+  "global_step": 3120,
+  "duration_seconds": 913.0908204000007,
+  "best": {
+    "epoch": 16,
+    "qwk": 0.9029864384563031,
+    "checkpoint": "best-epoch-16.pt",
+    "predictions": "val-epoch-16.csv"
+  },
+  "latest_validation": {
+    "qwk": 0.8961658802131691,
+    "macro_f1": 0.7053116291365137,
+    "accuracy": 0.8408360128617364,
+    "confusion_matrix": [
+      [
+        305,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        5,
+        39,
+        19,
+        0,
+        0
+      ],
+      [
+        0,
+        15,
+        135,
+        8,
+        11
+      ],
+      [
+        0,
+        2,
+        13,
+        16,
+        2
+      ],
+      [
+        0,
+        2,
+        16,
+        4,
+        28
+      ]
+    ],
+    "per_class": [
+      {
+        "grade": 0,
+        "precision": 0.9838709677419355,
+        "recall": 0.993485342019544,
+        "f1": 0.9886547811993517,
+        "support": 307
+      },
+      {
+        "grade": 1,
+        "precision": 0.6610169491525424,
+        "recall": 0.6190476190476191,
+        "f1": 0.639344262295082,
+        "support": 63
+      },
+      {
+        "grade": 2,
+        "precision": 0.7377049180327869,
+        "recall": 0.7988165680473372,
+        "f1": 0.7670454545454546,
+        "support": 169
+      },
+      {
+        "grade": 3,
+        "precision": 0.5517241379310345,
+        "recall": 0.48484848484848486,
+        "f1": 0.5161290322580645,
+        "support": 33
+      },
+      {
+        "grade": 4,
+        "precision": 0.6829268292682927,
+        "recall": 0.56,
+        "f1": 0.6153846153846154,
+        "support": 50
+      }
+    ]
+  },
+  "latest_checkpoint": "last.pt"
+}

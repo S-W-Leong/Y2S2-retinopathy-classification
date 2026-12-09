@@ -1,0 +1,23 @@
+{
+  "kaggle_handle": "sovitrath/diabetic-retinopathy-224x224-2019-data/versions/4",
+  "kaggle_dataset_id": "sovitrath/diabetic-retinopathy-224x224-2019-data",
+  "version": 4,
+  "url": "https://www.kaggle.com/datasets/sovitrath/diabetic-retinopathy-224x224-2019-data/versions/4",
+  "original_source": "https://www.kaggle.com/competitions/aptos2019-blindness-detection",
+  "original_terms": "https://www.kaggle.com/competitions/aptos2019-blindness-detection/rules",
+  "uploader_stated_license": "CC0: Public Domain",
+  "license_note": "The derivative uploader's license label is recorded as metadata; it does not establish permission to relicense or redistribute the original competition images.",
+  "version_created_utc": "2020-02-18T07:22:41.5Z",
+  "retrieved_date": "2026-11-14",
+  "archive_bytes": 249720395,
+  "archive_sha256": "8a6c20b4b645efa026e1695511e5eadf8a8bf0dd5bbf5d906f35b53919020ce3",
+  "labels_csv_sha256": "b2a3479695922e62c83c94a1a9ef669b4b6d68cc26a1d7090ebedecdd7dd79a5",
+  "image_count": 3662,
+  "label_counts": {"0": 1805, "1": 370, "2": 999, "3": 193, "4": 295},
+  "label_mapping": {"0": "No DR", "1": "Mild", "2": "Moderate", "3": "Severe", "4": "Proliferative DR"},
+  "labels_csv": "train.csv",
+  "image_layout": "colored_images/<class_directory>/<id_code>.png",
+  "resolution": [224, 224],
+  "patient_identifiers_available": false,
+  "preprocessing_provenance": "Uploader describes resizing to 224x224; upstream processing was not independently reconstructed from full-resolution originals."
+}

@@ -1,0 +1,9 @@
+#Add class_weights: sqrt
+data_config: ../data_transfer.yaml
+model: mobilenet_v3_small
+pretrained: true
+objective: classification
+class_weights: sqrt
+epochs: 20
+learning_rate: 0.0001
+weight_decay: 0.0001

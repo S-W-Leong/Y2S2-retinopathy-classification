@@ -1,0 +1,11 @@
+# ResNet-18 refinement: the only change from resnet18.yaml is the objective.
+# regression = one output score trained with SmoothL1 loss, then cut into grades at
+# 0.5 / 1.5 / 2.5 / 3.5. Why: QWK punishes far-off grades more, and regression treats
+# the grades as ordered (predicting 3 for a 4 costs less than predicting 0).
+data_config: ../data_transfer.yaml
+model: resnet18
+pretrained: true
+objective: regression
+epochs: 20
+learning_rate: 0.0001
+weight_decay: 0.0001

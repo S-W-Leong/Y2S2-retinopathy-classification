@@ -1,0 +1,11 @@
+# EfficientNet augmentation trial. Paths are relative to this YAML file.
+manifest_path: ../splits/aptos_cv67.csv
+image_root: null  # Supply the directory using --image-root in each runtime.
+image_suffix: .png
+image_size: 224
+batch_size: 16
+num_workers: 0
+seed: 67
+horizontal_flip: 0.0
+vertical_flip: 0.5
+rotation_degrees: 15.0

@@ -1,0 +1,11 @@
+# Original ImageNet transfer experiments. Geometry applies only during training.
+manifest_path: ../splits/aptos_cv67.csv
+image_root: null
+image_suffix: .png
+image_size: 224
+batch_size: 16
+num_workers: 0
+seed: 67
+horizontal_flip: 0.5
+vertical_flip: 0.5
+rotation_degrees: 15.0

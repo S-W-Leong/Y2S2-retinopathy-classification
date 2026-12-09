@@ -1,0 +1,180 @@
+{
+  "fold": "E",
+  "n": 622,
+  "checkpoint": "outputs/resnet18-sqrt-expected-grade-s67/fold-e/best-epoch-11.pt",
+  "checkpoint_sha256": "4d6f225bae9734759b1dd388a81f041dc6fa04d9e6cfa7c51ac77e0f73059335",
+  "selected_epoch": 11,
+  "run_metadata": "outputs/resnet18-sqrt-expected-grade-s67/fold-e/run.json",
+  "control_predictions": "outputs/resnet18-sqrt-expected-grade-s67/fold-e/val-epoch-11.csv",
+  "control_sha256": "166f76e40f32faa5cd8e57fac2ebd61446be6d8a07842078bacecab81c98c9be",
+  "control_check": {
+    "max_probability_delta": 0.003181159496307373,
+    "grade_mismatches": 0,
+    "archive_qwk": 0.9132900088741323
+  },
+  "manifest_sha256": "f1b28ccd75b83eb195a1dc7ffd00178d8d2da5b8251c3b77faa04fcdd55056d2",
+  "brightness_factor": 0.7,
+  "device": "mps",
+  "prediction_rule": "expected_grade",
+  "scores": {
+    "clean": {
+      "qwk": 0.9132900088741323,
+      "macro_f1": 0.6517073287214352,
+      "accuracy": 0.8086816720257235,
+      "confusion_matrix": [
+        [
+          295,
+          10,
+          2,
+          0,
+          0
+        ],
+        [
+          3,
+          32,
+          28,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          135,
+          22,
+          3
+        ],
+        [
+          0,
+          0,
+          6,
+          20,
+          6
+        ],
+        [
+          0,
+          1,
+          11,
+          17,
+          21
+        ]
+      ],
+      "per_class": [
+        {
+          "grade": 0,
+          "precision": 0.9899328859060402,
+          "recall": 0.9609120521172638,
+          "f1": 0.9752066115702479,
+          "support": 307
+        },
+        {
+          "grade": 1,
+          "precision": 0.6037735849056604,
+          "recall": 0.5079365079365079,
+          "f1": 0.5517241379310345,
+          "support": 63
+        },
+        {
+          "grade": 2,
+          "precision": 0.7417582417582418,
+          "recall": 0.7941176470588235,
+          "f1": 0.7670454545454546,
+          "support": 170
+        },
+        {
+          "grade": 3,
+          "precision": 0.3389830508474576,
+          "recall": 0.625,
+          "f1": 0.43956043956043955,
+          "support": 32
+        },
+        {
+          "grade": 4,
+          "precision": 0.7,
+          "recall": 0.42,
+          "f1": 0.525,
+          "support": 50
+        }
+      ]
+    },
+    "dark": {
+      "qwk": 0.9024344015463572,
+      "macro_f1": 0.6545571470131757,
+      "accuracy": 0.815112540192926,
+      "confusion_matrix": [
+        [
+          299,
+          6,
+          2,
+          0,
+          0
+        ],
+        [
+          4,
+          31,
+          28,
+          0,
+          0
+        ],
+        [
+          0,
+          13,
+          139,
+          16,
+          2
+        ],
+        [
+          0,
+          0,
+          9,
+          17,
+          6
+        ],
+        [
+          0,
+          1,
+          19,
+          9,
+          21
+        ]
+      ],
+      "per_class": [
+        {
+          "grade": 0,
+          "precision": 0.9867986798679867,
+          "recall": 0.9739413680781759,
+          "f1": 0.980327868852459,
+          "support": 307
+        },
+        {
+          "grade": 1,
+          "precision": 0.6078431372549019,
+          "recall": 0.49206349206349204,
+          "f1": 0.543859649122807,
+          "support": 63
+        },
+        {
+          "grade": 2,
+          "precision": 0.7055837563451777,
+          "recall": 0.8176470588235294,
+          "f1": 0.7574931880108992,
+          "support": 170
+        },
+        {
+          "grade": 3,
+          "precision": 0.40476190476190477,
+          "recall": 0.53125,
+          "f1": 0.4594594594594595,
+          "support": 32
+        },
+        {
+          "grade": 4,
+          "precision": 0.7241379310344828,
+          "recall": 0.42,
+          "f1": 0.5316455696202531,
+          "support": 50
+        }
+      ]
+    }
+  },
+  "seconds": 12.583040709141642
+}

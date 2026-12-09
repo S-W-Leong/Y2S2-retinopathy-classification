@@ -1,0 +1,169 @@
+{
+  "run_id": "fold-b",
+  "config_path": "configs/experiments/deit_tiny_scratch.yaml",
+  "settings": {
+    "experiment": {
+      "data_config": "configs/data.yaml",
+      "model": "deit_tiny",
+      "pretrained": false,
+      "objective": "classification",
+      "epochs": 20,
+      "learning_rate": 0.0001,
+      "weight_decay": 0.0001,
+      "head_dropout": 0.0,
+      "prediction_rule": "argmax"
+    },
+    "data": {
+      "manifest_path": "splits/aptos_cv67.csv",
+      "image_root": "data/aptos224-v4",
+      "image_suffix": ".png",
+      "image_size": 224,
+      "batch_size": 16,
+      "num_workers": 0,
+      "seed": 67,
+      "horizontal_flip": 0.0,
+      "vertical_flip": 0.0,
+      "rotation_degrees": 0.0,
+      "extra_augmentation": "none"
+    },
+    "optimizer": {
+      "name": "AdamW",
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08
+    },
+    "schedule": {
+      "name": "linear_warmup_cosine",
+      "warmup_epochs": 1,
+      "warmup_start_fraction": 0.1,
+      "final_lr": 1e-06
+    },
+    "loss": "cross_entropy",
+    "precision": "float32"
+  },
+  "manifest": {
+    "path": "splits/aptos_cv67.csv",
+    "sha256": "f1b28ccd75b83eb195a1dc7ffd00178d8d2da5b8251c3b77faa04fcdd55056d2",
+    "split_version": "aptos_cv67",
+    "dataset": {
+      "id": "sovitrath/diabetic-retinopathy-224x224-2019-data/versions/4",
+      "version": 4
+    },
+    "validation_fold": "B"
+  },
+  "weights": null,
+  "prediction_rule": "argmax",
+  "git": {
+    "commit": "f9ddcf8908d3f565adde03a33753086f4d221932",
+    "dirty": true
+  },
+  "device": "cuda:0",
+  "hardware": "Tesla T4",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "versions": {
+    "python": "3.12.3",
+    "torch": "2.9.1",
+    "torchvision": "0.24.1",
+    "Pillow": "12.3.0",
+    "PyYAML": "6.0.3",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "filelock": "4.2.10",
+    "timm": "1.0.31",
+    "huggingface-hub": "2.4.0",
+    "safetensors": "0.8.0"
+  },
+  "updates_per_epoch": 156,
+  "epochs_completed": 20,
+  "global_step": 3120,
+  "duration_seconds": 369.0954954290005,
+  "best": {
+    "epoch": 9,
+    "qwk": 0.7217191829565586,
+    "checkpoint": "best-epoch-9.pt",
+    "predictions": "val-epoch-9.csv"
+  },
+  "latest_validation": {
+    "qwk": 0.6884348654776576,
+    "macro_f1": 0.41077304644670026,
+    "accuracy": 0.7174959871589085,
+    "confusion_matrix": [
+      [
+        293,
+        3,
+        10,
+        0,
+        0
+      ],
+      [
+        6,
+        25,
+        32,
+        0,
+        0
+      ],
+      [
+        15,
+        25,
+        127,
+        3,
+        0
+      ],
+      [
+        3,
+        8,
+        20,
+        2,
+        0
+      ],
+      [
+        3,
+        8,
+        37,
+        3,
+        0
+      ]
+    ],
+    "per_class": [
+      {
+        "grade": 0,
+        "precision": 0.915625,
+        "recall": 0.9575163398692811,
+        "f1": 0.9361022364217252,
+        "support": 306
+      },
+      {
+        "grade": 1,
+        "precision": 0.36231884057971014,
+        "recall": 0.3968253968253968,
+        "f1": 0.3787878787878788,
+        "support": 63
+      },
+      {
+        "grade": 2,
+        "precision": 0.5619469026548672,
+        "recall": 0.7470588235294118,
+        "f1": 0.6414141414141414,
+        "support": 170
+      },
+      {
+        "grade": 3,
+        "precision": 0.25,
+        "recall": 0.06060606060606061,
+        "f1": 0.0975609756097561,
+        "support": 33
+      },
+      {
+        "grade": 4,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 51
+      }
+    ]
+  },
+  "latest_checkpoint": "last.pt"
+}

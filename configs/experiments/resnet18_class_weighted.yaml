@@ -1,0 +1,11 @@
+# ResNet-18 refinement: the only change from resnet18.yaml is class_weights.
+# Why: the baseline (mean_val_qwk 0.8946) often predicts rare grades 3 and 4 as grade 2.
+# balanced = every grade counts the same in the loss (weights from the training fold only).
+data_config: ../data_transfer.yaml
+model: resnet18
+pretrained: true
+objective: classification
+class_weights: balanced
+epochs: 20
+learning_rate: 0.0001
+weight_decay: 0.0001

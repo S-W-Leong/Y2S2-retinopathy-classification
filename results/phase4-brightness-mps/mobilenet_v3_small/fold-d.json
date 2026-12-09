@@ -1,0 +1,180 @@
+{
+  "fold": "D",
+  "n": 622,
+  "checkpoint": "outputs/mobilenet-v3-small-corn-expected-grade-s67-rerun2/fold-d/best-epoch-17.pt",
+  "checkpoint_sha256": "d652440b3d95446c40c2cc129d5a0834ad7659d94337e7dc31552f80e13b5066",
+  "selected_epoch": 17,
+  "run_metadata": "outputs/mobilenet-v3-small-corn-expected-grade-s67-rerun2/fold-d/run.json",
+  "control_predictions": "outputs/mobilenet-v3-small-corn-expected-grade-s67-rerun2/fold-d/val-epoch-17.csv",
+  "control_sha256": "ded02dc211d3e19236ccc08ce66448d9d1002e5d2bc3ae7e2853e2d26fe3c01c",
+  "control_check": {
+    "max_probability_delta": 0.008038938045501709,
+    "grade_mismatches": 0,
+    "archive_qwk": 0.8878880909705188
+  },
+  "manifest_sha256": "f1b28ccd75b83eb195a1dc7ffd00178d8d2da5b8251c3b77faa04fcdd55056d2",
+  "brightness_factor": 0.7,
+  "device": "mps",
+  "prediction_rule": "expected_grade",
+  "scores": {
+    "clean": {
+      "qwk": 0.8878880909705188,
+      "macro_f1": 0.6035700505282499,
+      "accuracy": 0.7958199356913184,
+      "confusion_matrix": [
+        [
+          305,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          8,
+          33,
+          21,
+          1,
+          0
+        ],
+        [
+          1,
+          15,
+          129,
+          23,
+          1
+        ],
+        [
+          0,
+          1,
+          16,
+          15,
+          1
+        ],
+        [
+          1,
+          2,
+          14,
+          20,
+          13
+        ]
+      ],
+      "per_class": [
+        {
+          "grade": 0,
+          "precision": 0.9682539682539683,
+          "recall": 0.993485342019544,
+          "f1": 0.9807073954983923,
+          "support": 307
+        },
+        {
+          "grade": 1,
+          "precision": 0.6346153846153846,
+          "recall": 0.5238095238095238,
+          "f1": 0.5739130434782609,
+          "support": 63
+        },
+        {
+          "grade": 2,
+          "precision": 0.712707182320442,
+          "recall": 0.7633136094674556,
+          "f1": 0.7371428571428571,
+          "support": 169
+        },
+        {
+          "grade": 3,
+          "precision": 0.2542372881355932,
+          "recall": 0.45454545454545453,
+          "f1": 0.32608695652173914,
+          "support": 33
+        },
+        {
+          "grade": 4,
+          "precision": 0.8666666666666667,
+          "recall": 0.26,
+          "f1": 0.4,
+          "support": 50
+        }
+      ]
+    },
+    "dark": {
+      "qwk": 0.8718483066561737,
+      "macro_f1": 0.6067837333189325,
+      "accuracy": 0.7990353697749196,
+      "confusion_matrix": [
+        [
+          302,
+          3,
+          2,
+          0,
+          0
+        ],
+        [
+          14,
+          29,
+          19,
+          1,
+          0
+        ],
+        [
+          3,
+          16,
+          138,
+          10,
+          2
+        ],
+        [
+          0,
+          1,
+          17,
+          12,
+          3
+        ],
+        [
+          2,
+          1,
+          18,
+          13,
+          16
+        ]
+      ],
+      "per_class": [
+        {
+          "grade": 0,
+          "precision": 0.940809968847352,
+          "recall": 0.9837133550488599,
+          "f1": 0.9617834394904459,
+          "support": 307
+        },
+        {
+          "grade": 1,
+          "precision": 0.58,
+          "recall": 0.4603174603174603,
+          "f1": 0.5132743362831859,
+          "support": 63
+        },
+        {
+          "grade": 2,
+          "precision": 0.711340206185567,
+          "recall": 0.8165680473372781,
+          "f1": 0.7603305785123967,
+          "support": 169
+        },
+        {
+          "grade": 3,
+          "precision": 0.3333333333333333,
+          "recall": 0.36363636363636365,
+          "f1": 0.34782608695652173,
+          "support": 33
+        },
+        {
+          "grade": 4,
+          "precision": 0.7619047619047619,
+          "recall": 0.32,
+          "f1": 0.4507042253521127,
+          "support": 50
+        }
+      ]
+    }
+  },
+  "seconds": 3.584127249661833
+}

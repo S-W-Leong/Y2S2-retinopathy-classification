@@ -1,0 +1,18 @@
+{
+  "fold_qwk": {
+    "A": 0.7108187381514919,
+    "B": 0.7290439084448344,
+    "C": 0.7393540829404361,
+    "D": 0.7775049839607887,
+    "E": 0.7566956372926522
+  },
+  "mean_val_qwk": 0.7426834701580407,
+  "duration_seconds": 1499.8197435999987,
+  "git_commit": "f9ddcf8908d3f565adde03a33753086f4d221932",
+  "dataset": {
+    "id": "sovitrath/diabetic-retinopathy-224x224-2019-data/versions/4",
+    "version": 4
+  },
+  "split_version": "aptos_cv67",
+  "manifest_sha256": "f1b28ccd75b83eb195a1dc7ffd00178d8d2da5b8251c3b77faa04fcdd55056d2"
+}

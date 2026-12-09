@@ -1,0 +1,3 @@
+# Preserve the byte content of the manifest and recorded predictions.
+splits/aptos_cv67.csv -text
+results/**/*.csv -text whitespace=cr-at-eol

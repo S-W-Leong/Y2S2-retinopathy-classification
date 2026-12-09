@@ -1,0 +1,168 @@
+{
+  "analysis": "Post-hoc decoder comparison for the frozen standard DeiT-Tiny unweighted CORN refit",
+  "test_images": 549,
+  "source": "outputs/phase4-held-out-s67/deit_tiny.csv",
+  "source_sha256": "22d2228b84e63f8ae78c13c199db1caebc44ae05095522b4f6df5bf77f86732d",
+  "checkpoint_sha256": "ca45f080fd894db2e149322a2a72f31bf9426cc0e912c96baabc18b33338e1d1",
+  "changed_predictions": 29,
+  "argmax": {
+    "qwk": 0.8927554510883067,
+    "macro_f1": 0.6554252203534895,
+    "accuracy": 0.8233151183970856,
+    "confusion_matrix": [
+      [
+        267,
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        34,
+        19,
+        0,
+        0
+      ],
+      [
+        0,
+        17,
+        121,
+        5,
+        7
+      ],
+      [
+        0,
+        0,
+        18,
+        9,
+        2
+      ],
+      [
+        0,
+        3,
+        14,
+        6,
+        21
+      ]
+    ],
+    "per_class": [
+      {
+        "grade": 0,
+        "precision": 0.9925650557620818,
+        "recall": 0.985239852398524,
+        "f1": 0.9888888888888889,
+        "support": 271
+      },
+      {
+        "grade": 1,
+        "precision": 0.5862068965517241,
+        "recall": 0.6181818181818182,
+        "f1": 0.6017699115044248,
+        "support": 55
+      },
+      {
+        "grade": 2,
+        "precision": 0.7034883720930233,
+        "recall": 0.8066666666666666,
+        "f1": 0.7515527950310559,
+        "support": 150
+      },
+      {
+        "grade": 3,
+        "precision": 0.45,
+        "recall": 0.3103448275862069,
+        "f1": 0.3673469387755102,
+        "support": 29
+      },
+      {
+        "grade": 4,
+        "precision": 0.7,
+        "recall": 0.4772727272727273,
+        "f1": 0.5675675675675675,
+        "support": 44
+      }
+    ],
+    "errors_of_two_or_more_grades": 24
+  },
+  "expected_grade": {
+    "qwk": 0.901626360203955,
+    "macro_f1": 0.66067762552672,
+    "accuracy": 0.8142076502732241,
+    "confusion_matrix": [
+      [
+        267,
+        3,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        34,
+        20,
+        0,
+        0
+      ],
+      [
+        0,
+        16,
+        113,
+        19,
+        2
+      ],
+      [
+        0,
+        0,
+        14,
+        14,
+        1
+      ],
+      [
+        0,
+        2,
+        14,
+        9,
+        19
+      ]
+    ],
+    "per_class": [
+      {
+        "grade": 0,
+        "precision": 0.996268656716418,
+        "recall": 0.985239852398524,
+        "f1": 0.9907235621521335,
+        "support": 271
+      },
+      {
+        "grade": 1,
+        "precision": 0.6181818181818182,
+        "recall": 0.6181818181818182,
+        "f1": 0.6181818181818182,
+        "support": 55
+      },
+      {
+        "grade": 2,
+        "precision": 0.6975308641975309,
+        "recall": 0.7533333333333333,
+        "f1": 0.7243589743589743,
+        "support": 150
+      },
+      {
+        "grade": 3,
+        "precision": 0.3333333333333333,
+        "recall": 0.4827586206896552,
+        "f1": 0.39436619718309857,
+        "support": 29
+      },
+      {
+        "grade": 4,
+        "precision": 0.8636363636363636,
+        "recall": 0.4318181818181818,
+        "f1": 0.5757575757575758,
+        "support": 44
+      }
+    ],
+    "errors_of_two_or_more_grades": 19
+  }
+}

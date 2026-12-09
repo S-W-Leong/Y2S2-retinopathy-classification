@@ -1,0 +1,8 @@
+data_config: ../data_transfer.yaml
+model: efficientnet_b0
+pretrained: true
+objective: classification
+epochs: 20
+learning_rate: 0.0001
+weight_decay: 0.01
+class_weighting: inverse_sqrt

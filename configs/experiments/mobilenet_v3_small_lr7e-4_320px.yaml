@@ -1,0 +1,9 @@
+# Step 18: combine the two step 16-17 improvements, peak learning rate 7e-4 (step 16A)
+# and 320 x 320 inputs (step 17), on the cross-entropy recipe with argmax decoding.
+data_config: ../data_mobilenet_320px.yaml
+model: mobilenet_v3_small
+pretrained: true
+objective: classification
+epochs: 20
+learning_rate: 0.0007
+weight_decay: 0.0001

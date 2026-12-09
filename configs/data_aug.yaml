@@ -1,0 +1,16 @@
+# Original transfer settings plus stronger training augmentation.
+# Only brightness, contrast and zoom differ from data_transfer.yaml. Validation and test
+# images are never augmented. Paths below are relative to this YAML file.
+manifest_path: ../splits/aptos_cv67.csv
+image_root: null  # Supply the directory using --image-root in each runtime.
+image_suffix: .png
+image_size: 224
+batch_size: 16
+num_workers: 0
+seed: 67
+horizontal_flip: 0.5
+vertical_flip: 0.5
+rotation_degrees: 15.0
+brightness: 0.2  # brightness multiplied by a random factor in [0.8, 1.2]
+contrast: 0.2    # contrast multiplied by a random factor in [0.8, 1.2]
+zoom: 0.1        # zoom in around the centre by a random 0-10%

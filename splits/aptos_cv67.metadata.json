@@ -1,0 +1,92 @@
+{
+  "source": {
+    "archive_bytes": 249720395,
+    "archive_sha256": "8a6c20b4b645efa026e1695511e5eadf8a8bf0dd5bbf5d906f35b53919020ce3",
+    "image_count": 3662,
+    "image_layout": "colored_images/<class_directory>/<id_code>.png",
+    "kaggle_dataset_id": "sovitrath/diabetic-retinopathy-224x224-2019-data",
+    "kaggle_handle": "sovitrath/diabetic-retinopathy-224x224-2019-data/versions/4",
+    "label_counts": {
+      "0": 1805,
+      "1": 370,
+      "2": 999,
+      "3": 193,
+      "4": 295
+    },
+    "label_mapping": {
+      "0": "No DR",
+      "1": "Mild",
+      "2": "Moderate",
+      "3": "Severe",
+      "4": "Proliferative DR"
+    },
+    "labels_csv": "train.csv",
+    "labels_csv_sha256": "b2a3479695922e62c83c94a1a9ef669b4b6d68cc26a1d7090ebedecdd7dd79a5",
+    "license_note": "The derivative uploader's license label is recorded as metadata; it does not establish permission to relicense or redistribute the original competition images.",
+    "original_source": "https://www.kaggle.com/competitions/aptos2019-blindness-detection",
+    "original_terms": "https://www.kaggle.com/competitions/aptos2019-blindness-detection/rules",
+    "patient_identifiers_available": false,
+    "preprocessing_provenance": "Uploader describes resizing to 224x224; upstream processing was not independently reconstructed from full-resolution originals.",
+    "resolution": [
+      224,
+      224
+    ],
+    "retrieved_date": "2026-11-14",
+    "uploader_stated_license": "CC0: Public Domain",
+    "url": "https://www.kaggle.com/datasets/sovitrath/diabetic-retinopathy-224x224-2019-data/versions/4",
+    "version": 4,
+    "version_created_utc": "2020-02-18T07:22:41.5Z"
+  },
+  "seed": 67,
+  "method": "StratifiedGroupKFold(5, shuffle=True) on v1 train and val; retain v1 test",
+  "scikit_learn_version": "1.9.1",
+  "input_audit": "aptos_v1.audit.csv",
+  "input_audit_sha256": "e47190a93cd165bd12847192ce3876b9bc29e4b7bc390f9995fbb62f8d417d35",
+  "class_counts": {
+    "A": {
+      "0": 307,
+      "1": 63,
+      "2": 170,
+      "3": 33,
+      "4": 50
+    },
+    "B": {
+      "0": 306,
+      "1": 63,
+      "2": 170,
+      "3": 33,
+      "4": 51
+    },
+    "C": {
+      "0": 307,
+      "1": 63,
+      "2": 170,
+      "3": 33,
+      "4": 50
+    },
+    "D": {
+      "0": 307,
+      "1": 63,
+      "2": 169,
+      "3": 33,
+      "4": 50
+    },
+    "E": {
+      "0": 307,
+      "1": 63,
+      "2": 170,
+      "3": 32,
+      "4": 50
+    },
+    "test": {
+      "0": 271,
+      "1": 55,
+      "2": 150,
+      "3": 29,
+      "4": 44
+    }
+  },
+  "artifact_sha256": {
+    "manifest": "f1b28ccd75b83eb195a1dc7ffd00178d8d2da5b8251c3b77faa04fcdd55056d2"
+  }
+}

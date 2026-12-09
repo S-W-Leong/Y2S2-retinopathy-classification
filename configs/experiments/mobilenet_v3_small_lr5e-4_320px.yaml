@@ -1,0 +1,8 @@
+# Step 17: the step 13B recipe with 320 x 320 inputs, so the last feature map is 10 x 10, not 7 x 7.
+data_config: ../data_mobilenet_320px.yaml
+model: mobilenet_v3_small
+pretrained: true
+objective: classification
+epochs: 20
+learning_rate: 0.0005
+weight_decay: 0.0001

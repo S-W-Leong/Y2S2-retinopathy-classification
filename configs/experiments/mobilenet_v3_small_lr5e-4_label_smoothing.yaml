@@ -1,0 +1,10 @@
+# Step 14: the step 13B recipe (cross-entropy, lr 5e-4) with label smoothing 0.1.
+# Train loss falls near 0.1 while validation loss rises, so soften one-hot targets.
+data_config: ../data_transfer.yaml
+model: mobilenet_v3_small
+pretrained: true
+objective: classification
+epochs: 20
+learning_rate: 0.0005
+weight_decay: 0.0001
+label_smoothing: 0.1

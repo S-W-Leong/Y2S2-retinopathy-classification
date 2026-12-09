@@ -1,0 +1,13 @@
+# ResNet-18 refinement: the only change from resnet18_class_weighted_sqrt.yaml is decode.
+# expected_grade = 0*p0 + 1*p1 + 2*p2 + 3*p3 + 4*p4, cut into grades at 0.5 / 1.5 / 2.5 / 3.5.
+# Why: QWK punishes far-off grades more. On the saved sqrt predictions this gave mean QWK
+# 0.9031 vs 0.8948 with argmax. The checkpoint is now also chosen with this rule.
+data_config: ../data_transfer.yaml
+model: resnet18
+pretrained: true
+objective: classification
+class_weights: sqrt
+decode: expected_grade
+epochs: 20
+learning_rate: 0.0001
+weight_decay: 0.0001

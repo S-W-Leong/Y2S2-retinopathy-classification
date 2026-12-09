@@ -1,0 +1,11 @@
+# ResNet-18 refinement: the only change from resnet18.yaml is class_weights.
+# sqrt = a softer version of balanced. Rare grades still count more, but less strongly,
+# so grades 0 and 2 lose less accuracy. Weights come from the training fold only.
+data_config: ../data_transfer.yaml
+model: resnet18
+pretrained: true
+objective: classification
+class_weights: sqrt
+epochs: 20
+learning_rate: 0.0001
+weight_decay: 0.0001

@@ -1,0 +1,26 @@
+program: src.cross_validate
+method: random
+run_cap: 4
+metric:
+  name: mean_val_qwk
+  goal: maximize
+parameters:
+  learning_rate:
+    distribution: log_uniform_values
+    min: 0.00003
+    max: 0.0003
+  weight_decay:
+    distribution: log_uniform_values
+    min: 0.00003
+    max: 0.0003
+command:
+  - ${env}
+  - ${interpreter}
+  - -m
+  - ${program}
+  - --config
+  - configs/experiments/resnet18.yaml
+  - --image-root
+  - data/aptos224-v4
+  - --device
+  - cuda

@@ -1,0 +1,10 @@
+# Step 15B: the step 13B recipe with focal loss (gamma 2) in place of cross-entropy.
+# Focal loss down-weights images the model already classifies confidently.
+data_config: ../data_transfer.yaml
+model: mobilenet_v3_small
+pretrained: true
+objective: classification
+epochs: 20
+learning_rate: 0.0005
+weight_decay: 0.0001
+focal_gamma: 2.0

@@ -1,0 +1,235 @@
+{
+  "started_utc": "2026-12-08T14:56:59.249083+00:00",
+  "git": {
+    "commit": "3cacdcf8d8d556b6c01b0a2005f8e21ecc9b67c7",
+    "dirty": true
+  },
+  "evaluator_sha256": "b7ccad0f2e0bacae57b7040dfe84ab86bc4a367b8f8b289b28e558d66a07c44c",
+  "refit_protocol": {
+    "description": "Follow-up held-out evaluation of the updated MobileNetV3-Small recipe on the same 549 images as the 6 December 2026 phase-4 evaluation.",
+    "frozen_utc": "2026-12-08T11:34:10.160869+00:00",
+    "manifest": "splits\\aptos_cv67.csv",
+    "manifest_sha256": "f1b28ccd75b83eb195a1dc7ffd00178d8d2da5b8251c3b77faa04fcdd55056d2",
+    "split_version": "aptos_cv67",
+    "models": {
+      "mobilenet_v3_small": {
+        "source_cv_dir": "outputs/mobilenet-v3-small-lr7e-4-320px-s67",
+        "source_cv_wandb_run": "h93odzky",
+        "source_cv_mean_qwk": 0.8982805080636861,
+        "selection": "Highest mean validation QWK among the MobileNetV3-Small trials on development folds A-E; chosen before any test inference for this recipe.",
+        "recipe": "ImageNet weights, unweighted cross-entropy, AdamW peak LR 0.0007, weight decay 0.0001, 20 epochs, batch 16, seed 67, 320 x 320 inputs, training flips 0.5/0.5 and rotation 15 degrees, argmax decoding, epoch-20 checkpoint"
+      }
+    },
+    "note": "Selection of this recipe happened after the original held-out evaluation; the earlier CORN expected-grade refit (checkpoint 228c4b732266) remains the originally frozen MobileNet result."
+  },
+  "checkpoint_sha256": {
+    "mobilenet_v3_small": "1961508a3d622921e64ddc30ffd6c51bad20296da48c59da3a3b7b6c7086947b"
+  },
+  "recipes": {
+    "mobilenet_v3_small": {
+      "objective": "classification",
+      "decoder": "argmax",
+      "image_size": 320
+    }
+  },
+  "ensembles": {},
+  "test_images": 549,
+  "hardware": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "device": "cuda:0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.9.1+cu128",
+  "precision": "float32",
+  "cpu_threads": 6,
+  "test_batch_size": 16,
+  "metrics": {
+    "mobilenet_v3_small": {
+      "qwk": 0.9099442687892918,
+      "macro_f1": 0.7080238477343199,
+      "accuracy": 0.8469945355191257,
+      "confusion_matrix": [
+        [
+          265,
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          40,
+          12,
+          1,
+          0
+        ],
+        [
+          0,
+          11,
+          122,
+          12,
+          5
+        ],
+        [
+          0,
+          0,
+          15,
+          11,
+          3
+        ],
+        [
+          1,
+          2,
+          9,
+          5,
+          27
+        ]
+      ],
+      "per_class": [
+        {
+          "grade": 0,
+          "precision": 0.9888059701492538,
+          "recall": 0.977859778597786,
+          "f1": 0.9833024118738405,
+          "support": 271
+        },
+        {
+          "grade": 1,
+          "precision": 0.6779661016949152,
+          "recall": 0.7272727272727273,
+          "f1": 0.7017543859649122,
+          "support": 55
+        },
+        {
+          "grade": 2,
+          "precision": 0.7721518987341772,
+          "recall": 0.8133333333333334,
+          "f1": 0.7922077922077922,
+          "support": 150
+        },
+        {
+          "grade": 3,
+          "precision": 0.3793103448275862,
+          "recall": 0.3793103448275862,
+          "f1": 0.3793103448275862,
+          "support": 29
+        },
+        {
+          "grade": 4,
+          "precision": 0.7714285714285715,
+          "recall": 0.6136363636363636,
+          "f1": 0.6835443037974683,
+          "support": 44
+        }
+      ],
+      "errors_2plus": 18,
+      "predictions_sha256": "014de82ca234946aa9dffc470d543ddf467f61ecd59dfc9a31cd1704f7a76edd"
+    }
+  },
+  "latency": {
+    "mobilenet_v3_small": {
+      "median_ms": 18.894849999999998,
+      "p95_ms": 24.053900000000002,
+      "samples_ms": [
+        18.5116,
+        21.703,
+        18.8958,
+        13.7119,
+        18.2916,
+        14.2581,
+        17.0549,
+        16.0085,
+        15.675,
+        16.9608,
+        14.4339,
+        16.0937,
+        17.5269,
+        15.0285,
+        16.2782,
+        25.0476,
+        19.4579,
+        20.37,
+        22.7875,
+        22.0861,
+        24.9592,
+        23.7832,
+        24.6322,
+        23.3065,
+        21.6519,
+        22.433,
+        21.2776,
+        23.9164,
+        23.6108,
+        24.0389,
+        27.4477,
+        24.3389,
+        20.6837,
+        21.4511,
+        16.8847,
+        19.5314,
+        21.9684,
+        21.3773,
+        18.9975,
+        21.1026,
+        19.5025,
+        18.9599,
+        16.5343,
+        18.0324,
+        18.8939,
+        20.0065,
+        19.6432,
+        21.8641,
+        19.3961,
+        18.1833,
+        17.0758,
+        18.1733,
+        16.5417,
+        15.7561,
+        14.2194,
+        14.7393,
+        15.6968,
+        17.7437,
+        15.5989,
+        16.7807,
+        18.431,
+        17.2385,
+        15.4123,
+        14.7633,
+        14.0792,
+        15.0122,
+        19.5869,
+        17.9119,
+        19.9791,
+        22.8484,
+        21.3532,
+        21.5998,
+        19.7895,
+        19.0849,
+        18.4705,
+        20.1577,
+        20.213,
+        20.218,
+        18.5542,
+        16.5301,
+        16.4544,
+        13.529,
+        14.6143,
+        23.1163,
+        19.6893,
+        14.8041,
+        14.1774,
+        15.3456,
+        15.0492,
+        18.8869,
+        17.8902,
+        20.1061,
+        18.5371,
+        17.7234,
+        19.1546,
+        19.7677,
+        19.7439,
+        16.91,
+        19.7806,
+        19.0245
+      ]
+    }
+  }
+}

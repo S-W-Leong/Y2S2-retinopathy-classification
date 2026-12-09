@@ -1,0 +1,180 @@
+{
+  "fold": "A",
+  "n": 623,
+  "checkpoint": "outputs/mobilenet-v3-small-corn-expected-grade-s67-rerun2/fold-a/best-epoch-14.pt",
+  "checkpoint_sha256": "a2417776da19d07cef219889e986347679522bd2af88387d816f1e315d5453e1",
+  "selected_epoch": 14,
+  "run_metadata": "outputs/mobilenet-v3-small-corn-expected-grade-s67-rerun2/fold-a/run.json",
+  "control_predictions": "outputs/mobilenet-v3-small-corn-expected-grade-s67-rerun2/fold-a/val-epoch-14.csv",
+  "control_sha256": "6eeffec5ba4322f7b49eed3f53fa81bea49cffd9db71cc9d899769e6cf40f011",
+  "control_check": {
+    "max_probability_delta": 0.009709417819976807,
+    "grade_mismatches": 1,
+    "archive_qwk": 0.8910733776606128
+  },
+  "manifest_sha256": "f1b28ccd75b83eb195a1dc7ffd00178d8d2da5b8251c3b77faa04fcdd55056d2",
+  "brightness_factor": 0.7,
+  "device": "mps",
+  "prediction_rule": "expected_grade",
+  "scores": {
+    "clean": {
+      "qwk": 0.8907033291324729,
+      "macro_f1": 0.6360094862426489,
+      "accuracy": 0.8170144462279294,
+      "confusion_matrix": [
+        [
+          301,
+          5,
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          44,
+          16,
+          0,
+          0
+        ],
+        [
+          6,
+          14,
+          136,
+          13,
+          1
+        ],
+        [
+          0,
+          1,
+          11,
+          17,
+          4
+        ],
+        [
+          1,
+          0,
+          17,
+          21,
+          11
+        ]
+      ],
+      "per_class": [
+        {
+          "grade": 0,
+          "precision": 0.9678456591639871,
+          "recall": 0.9804560260586319,
+          "f1": 0.9741100323624595,
+          "support": 307
+        },
+        {
+          "grade": 1,
+          "precision": 0.6875,
+          "recall": 0.6984126984126984,
+          "f1": 0.6929133858267716,
+          "support": 63
+        },
+        {
+          "grade": 2,
+          "precision": 0.7513812154696132,
+          "recall": 0.8,
+          "f1": 0.7749287749287749,
+          "support": 170
+        },
+        {
+          "grade": 3,
+          "precision": 0.3333333333333333,
+          "recall": 0.5151515151515151,
+          "f1": 0.40476190476190477,
+          "support": 33
+        },
+        {
+          "grade": 4,
+          "precision": 0.6875,
+          "recall": 0.22,
+          "f1": 0.3333333333333333,
+          "support": 50
+        }
+      ]
+    },
+    "dark": {
+      "qwk": 0.8529087872829202,
+      "macro_f1": 0.6011215350775091,
+      "accuracy": 0.7913322632423756,
+      "confusion_matrix": [
+        [
+          301,
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          6,
+          38,
+          19,
+          0,
+          0
+        ],
+        [
+          10,
+          21,
+          128,
+          10,
+          1
+        ],
+        [
+          0,
+          1,
+          11,
+          17,
+          4
+        ],
+        [
+          3,
+          0,
+          21,
+          17,
+          9
+        ]
+      ],
+      "per_class": [
+        {
+          "grade": 0,
+          "precision": 0.940625,
+          "recall": 0.9804560260586319,
+          "f1": 0.960127591706539,
+          "support": 307
+        },
+        {
+          "grade": 1,
+          "precision": 0.5757575757575758,
+          "recall": 0.6031746031746031,
+          "f1": 0.5891472868217055,
+          "support": 63
+        },
+        {
+          "grade": 2,
+          "precision": 0.7150837988826816,
+          "recall": 0.7529411764705882,
+          "f1": 0.7335243553008596,
+          "support": 170
+        },
+        {
+          "grade": 3,
+          "precision": 0.38636363636363635,
+          "recall": 0.5151515151515151,
+          "f1": 0.44155844155844154,
+          "support": 33
+        },
+        {
+          "grade": 4,
+          "precision": 0.6428571428571429,
+          "recall": 0.18,
+          "f1": 0.28125,
+          "support": 50
+        }
+      ]
+    }
+  },
+  "seconds": 4.03377008298412
+}
